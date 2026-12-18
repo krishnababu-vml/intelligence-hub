@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 
 import Market from "./components/Market";
 import Login from "./components/Login";
+import { Analytics } from "@vercel/analytics/next"
 
 export default function App() {
   const [login, setLogin] = useState(false);
@@ -25,6 +26,7 @@ export default function App() {
     <>
       {!login && <Login loggedIn={loggedIn} />}
       {login && <Market />}
+      <Analytics />
     </>
   );
 }
