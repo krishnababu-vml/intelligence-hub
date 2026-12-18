@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 
 import Market from "./components/Market";
 import Login from "./components/Login";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react"
 
 export default function App() {
   const [login, setLogin] = useState(false);
